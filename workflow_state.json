@@ -1,0 +1,25 @@
+{
+  "agents": {
+    "narrative_scriptwriter": {
+      "agent_id": "69a3a13492a07d0eee234bf4",
+      "name": "Narrative Scriptwriter Agent"
+    },
+    "scene_architect": {
+      "agent_id": "69a3a13403b0071c99839cfb",
+      "name": "Scene Architect Agent"
+    },
+    "voiceover_director": {
+      "agent_id": "69a3a1358650d8519f15b020",
+      "name": "Voiceover Director Agent"
+    },
+    "trailer_production_manager": {
+      "agent_id": "69a3a1534621c31666d0ae81",
+      "name": "Trailer Production Manager"
+    },
+    "delivery_compilation": {
+      "agent_id": "69a3a1538650d8519f15b024",
+      "name": "Delivery Compilation Agent"
+    }
+  },
+  "workflow": "manager-subagent-hybrid"
+}

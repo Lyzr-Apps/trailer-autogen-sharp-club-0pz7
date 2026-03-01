@@ -1,0 +1,42 @@
+{
+  "agent_name": "Trailer Production Manager",
+  "agent_id": "69a3a1534621c31666d0ae81",
+  "description": "Coordinates narrative, scene, and voiceover sub-agents; aggregates outputs into a unified trailer blueprint package",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "trailer_blueprint": {
+      "project_title": "string",
+      "genre": "string",
+      "target_audience": "string",
+      "narrative_script": "string",
+      "scene_breakdown": "string",
+      "voiceover_script": "string",
+      "production_notes": "string",
+      "creative_summary": "string",
+      "recommendations": "string"
+    }
+  },
+  "example_response": {
+    "trailer_blueprint": {
+      "project_title": "sample string",
+      "genre": "sample string",
+      "target_audience": "sample string",
+      "narrative_script": "sample string",
+      "scene_breakdown": "sample string",
+      "voiceover_script": "sample string",
+      "production_notes": "sample string",
+      "creative_summary": "sample string",
+      "recommendations": "sample string"
+    }
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "agent_name": "Trailer Production Manager",
+  "agent_id": "69a3a1534621c31666d0ae81",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_fields": {
+    "project_title": {
+      "type": "string",
+      "description": "The project/film title"
+    },
+    "genre": {
+      "type": "string",
+      "description": "The genre classification"
+    },
+    "target_audience": {
+      "type": "string",
+      "description": "The target audience description"
+    },
+    "narrative_script": {
+      "type": "string",
+      "description": "The complete narrative script from the Narrative Scriptwriter"
+    },
+    "scene_breakdown": {
+      "type": "string",
+      "description": "The complete scene breakdown from the Scene Architect"
+    },
+    "voiceover_script": {
+      "type": "string",
+      "description": "The complete voiceover script from the Voiceover Director"
+    },
+    "production_notes": {
+      "type": "string",
+      "description": "Production notes summarizing creative approach and key decisions"
+    },
+    "creative_summary": {
+      "type": "string",
+      "description": "Executive summary of the creative direction"
+    },
+    "recommendations": {
+      "type": "string",
+      "description": "Recommendations for the production team"
+    }
+  }
+}

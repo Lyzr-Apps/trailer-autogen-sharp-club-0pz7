@@ -1,0 +1,30 @@
+{
+  "agent_name": "Delivery Compilation Agent",
+  "agent_id": "69a3a1538650d8519f15b024",
+  "description": "Compiles approved trailer blueprint into a structured, production-ready package document with all scripts, scene breakdowns, voiceover sheets, and production notes",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "package_summary": "string",
+    "compilation_status": "string",
+    "sections_included": "string",
+    "total_pages_estimate": "string",
+    "delivery_notes": "string"
+  },
+  "example_response": {
+    "package_summary": "sample string",
+    "compilation_status": "sample string",
+    "sections_included": "sample string",
+    "total_pages_estimate": "sample string",
+    "delivery_notes": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}
